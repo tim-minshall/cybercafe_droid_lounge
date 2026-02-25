@@ -1,0 +1,59 @@
+/* ===== VINTAGE CYBER CAFE THEME ===== */
+
+/* Import Cascadia Code */
+@import url("https://cdn.jsdelivr.net/npm/@fontsource/cascadia-code@5.0.17/index.css");
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  background-color: #000000;
+  color: #00ff66;
+  font-family: "Cascadia Code", monospace;
+  letter-spacing: 0.5px;
+  padding: 20px;
+  line-height: 1.6;
+  text-shadow: 0 0 5px #00ff66;
+}
+
+/* CRT Scanline Effect */
+body::after {
+  content: "";
+  pointer-events: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(0, 255, 0, 0.05),
+    rgba(0, 255, 0, 0.05) 2px,
+    transparent 2px,
+    transparent 4px
+  );
+  z-index: 999;
+}
+
+
+/* Paragraph spacing */
+p {
+  margin-bottom: 15px;
+}
+
+/* Links */
+a {
+  color: #ff00ff;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: #ffff00;
+  background-color: #111;
+}
+
